@@ -3,7 +3,5 @@ nav{
     height: 50px;
     width: 100vw;
     justify-content: center;
-    display: flex;
-    align-content: center;
     align-items: center;
 }
